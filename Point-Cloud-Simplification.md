@@ -1,4 +1,4 @@
-[點雲簡化](https://drive.google.com/open?id=1hNqn4NkYT-Wl4woaba9FpzX5zzcXMvxL)\([source](https://drive.google.com/open?id=1uKGUW9gzw0jszrGlPJj06OqIub2il3BA)\)
+[點雲簡化](https://drive.google.com/open?id=1hNqn4NkYT-Wl4woaba9FpzX5zzcXMvxL) \([source](https://drive.google.com/open?id=1uKGUW9gzw0jszrGlPJj06OqIub2il3BA)\)
 
 [Massive Time-Lapse Point Cloud Rendering in Virtual Reality](http://on-demand.gputechconf.com/siggraph/2016/presentation/sig1665-markus-schuetz-point-cloud-rendering-vr.pdf)
 
