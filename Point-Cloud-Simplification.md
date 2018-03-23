@@ -5,3 +5,5 @@
 [Feature-Preserving Simplification of Point Cloud by Using Clustering Approach Based on Mean Curvature](http://art-science.org/journal/v14n4/v14n4pp117/artsci-v14n4pp117.pdf)
 
 [A Linear Programming Approach for 3D Point Cloud Simplification](http://www.iaeng.org/IJCS/issues_v44/issue_1/IJCS_44_1_08.pdf)
+
+[Efficient Simplification of Point-Sampled Surfaces](http://lgg.epfl.ch/publications/2002/pauly_2002_ESP.pdf)
