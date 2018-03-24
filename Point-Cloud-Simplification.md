@@ -7,3 +7,5 @@
 [A Linear Programming Approach for 3D Point Cloud Simplification](http://www.iaeng.org/IJCS/issues_v44/issue_1/IJCS_44_1_08.pdf)
 
 [Efficient Simplification of Point-Sampled Surfaces](http://lgg.epfl.ch/publications/2002/pauly_2002_ESP.pdf)
+
+[點雲簡化2](https://drive.google.com/open?id=1NaOuIH1iOT0QclYQGOa8yrWo7tWdLvYA) \([source](https://drive.google.com/open?id=1j_gbENXkGSce9TjegC47DTTEptDFgUE1)\)
