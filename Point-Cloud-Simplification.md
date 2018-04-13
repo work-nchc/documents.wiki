@@ -9,3 +9,5 @@
 [Efficient Simplification of Point-Sampled Surfaces](http://lgg.epfl.ch/publications/2002/pauly_2002_ESP.pdf)
 
 [點雲簡化2](https://drive.google.com/open?id=1NaOuIH1iOT0QclYQGOa8yrWo7tWdLvYA) \([source](https://drive.google.com/open?id=1j_gbENXkGSce9TjegC47DTTEptDFgUE1)\)
+
+[Massive Time-Lapse Point Cloud Rendering with VR](http://on-demand.gputechconf.com/gtc/2016/presentation/s6512-innfarn-yoo-massive-time-lapse-vr.pdf)
