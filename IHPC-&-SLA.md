@@ -1,6 +1,6 @@
 [IHPC](https://www.a-star.edu.sg/ihpc)
 
-[IHPC簡報](https://drive.google.com/file/d/1Dfw-AeHsfZgBuHW2MMAGk0t54rU3lFCh/view?usp=sharing) \([source](https://drive.google.com/file/d/1lO8o0S5Hjkl3itghOFSFE6vT_szh05rv/view?usp=sharing)\)
+[IHPC簡報](https://drive.google.com/file/d/12JkeYodYBPuJxblFSgFDp-4l2OrHwl_c/view?usp=sharing) \([source](https://drive.google.com/file/d/1nguzAUXBIoc-xlW3JoCOmIagbXwhuRfD/view?usp=sharing)\)
 
 [Mapping Singapore in 3D](https://www.clc.gov.sg/documents/books/mapping%20singapore%20in%203d.pdf)
 
