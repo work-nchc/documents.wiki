@@ -9,3 +9,5 @@
 [A short comparison of freely available point cloud viewers for Windows](http://www.geonext.nl/wp-content/uploads/2014/05/Point-Cloud-Viewers.pdf)
 
 [Potree: Rendering Large Point Clouds in Web Browsers](https://www.cg.tuwien.ac.at/research/publications/2016/SCHUETZ-2016-POT/SCHUETZ-2016-POT-thesis.pdf)
+
+[potree](https://github.com/potree/)
