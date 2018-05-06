@@ -11,3 +11,5 @@
 [點雲簡化2](https://drive.google.com/open?id=1NaOuIH1iOT0QclYQGOa8yrWo7tWdLvYA) \([source](https://drive.google.com/open?id=1j_gbENXkGSce9TjegC47DTTEptDFgUE1)\)
 
 [Massive Time-Lapse Point Cloud Rendering with VR](http://on-demand.gputechconf.com/gtc/2016/presentation/s6512-innfarn-yoo-massive-time-lapse-vr.pdf)
+
+[關於點雲繪製的初期考察與規劃報告](https://drive.google.com/file/d/1uAGni9Mn69HxlNivgaG8V3utzXwayikQ/view?usp=sharing) \([source](https://drive.google.com/file/d/15-lEgGaJxnML7IuIP5uTjyNZD_IVFJ2_/view?usp=sharing)\)
