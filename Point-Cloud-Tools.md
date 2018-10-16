@@ -16,6 +16,4 @@
 
 [pyntcloud](http://pyntcloud.readthedocs.io/en/latest/)
 
-[COLMAP](https://colmap.github.io/)
-
 [Open3D](http://www.open3d.org/)
